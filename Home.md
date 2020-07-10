@@ -24,6 +24,7 @@
 * Microsoft Office 365 план А1
 * Microsoft Office 365 план А5 (одна учетная запись)
 * Microsoft Office 365 подписка "Power Automate per user plan"
+Все подписки можно найти в центре администрирования Вашей образовательной организации по ссылке: [Центр администрирования O365](https://admin.microsoft.com/AdminPortal/#/homepage)
 
 ### Архитектура решения
 
